@@ -182,7 +182,7 @@ void load(c_lib *cl, char const *path, lua_State *L, bool global) {
         }
         err = dlerror();
     }
-    luaL_error(L, err ? err : "dlopen() failed");
+    luaL_error(L, "%s", err ? err : "dlopen() failed");
 }
 
 bool is_c(c_lib const *cl) {

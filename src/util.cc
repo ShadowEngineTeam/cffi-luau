@@ -19,19 +19,19 @@ void *operator new[](std::size_t n) {
     return p;
 }
 
-void operator delete(void *p) {
+void operator delete(void *p) noexcept {
     free(p);
 }
 
-void operator delete[](void *p) {
+void operator delete[](void *p) noexcept {
     free(p);
 }
 
-void operator delete(void *p, std::size_t) {
+void operator delete(void *p, std::size_t) noexcept {
     free(p);
 }
 
-void operator delete[](void *p, std::size_t) {
+void operator delete[](void *p, std::size_t) noexcept {
     free(p);
 }
 

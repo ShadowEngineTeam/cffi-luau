@@ -333,7 +333,9 @@
 
 /* MSVC and clang */
 
+#ifndef _CRT_SECURE_NO_WARNINGS
 #define _CRT_SECURE_NO_WARNINGS 1
+#endif
 
 /* Luau does not define LUA_FILEHANDLE (no io library); cffi-luau references
  * it for FILE* userdata conversion, but the code path is dead on Luau.
